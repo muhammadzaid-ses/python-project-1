@@ -1,3 +1,5 @@
+![To-Do List project banner](docs/project-banner.svg)
+
 # 📝 To-Do List — Project 1
 
 **DecodeLabs Python Programming | Industrial Training Kit | Batch 2026**
@@ -88,3 +90,7 @@ Choose an option (1-4): 2
 
 *Part of the DecodeLabs Industrial Training Kit — Batch 2026*
 🌎 [www.decodelabs.tech](https://www.decodelabs.tech) · ✉ decodelabs.tech@gmail.com
+
+
+---
+[More projects](https://github.com/muhammadzaid-ses) · [LinkedIn](https://www.linkedin.com/in/muhammad-zaid-8396353a8)
