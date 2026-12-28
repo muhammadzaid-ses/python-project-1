@@ -6,6 +6,25 @@
 
 A command-line To-Do List application built as part of the Junior Python Developer track at DecodeLabs. This project focuses on **data management fundamentals** — storing, viewing, and removing multiple items using Python lists.
 
+## Project screens
+
+I added three tasks and chose option 2 to check their order before removing the first one.
+
+**Task list**
+
+[![Option 2 lists all three tasks in the order they were added.](docs/screens/list.webp)](docs/screens/list.webp)
+
+<details>
+<summary>View the opening screen</summary>
+
+**Main menu**
+
+[![The opening menu lets you add, display or remove tasks.](docs/screens/menu.webp)](docs/screens/menu.webp)
+
+</details>
+
+[Project page](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/todo) · [More projects](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)
+
 ---
 
 ## 📌 Overview
